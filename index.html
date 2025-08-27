@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shipment Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="">Home </a></li>
+                <li><a href="#GetCred">Track</a></li>
+                <li><a href="#about">About us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section id="hero">
+        <div class="hero-content">
+            <h1>Track Your Shipments</h1>
+            <p>Real-time tracking for all your packages across multiple couriers</p>
+            <a href="#GetCred" class="cta-button">Start Tracking</a>
+        </div>
+    </section>
+    <section id="trackWrapper">
+        <section id="Track">
+            <form id="GetCred">
+                <label for="TrackId">Enter the Consignment*</label>
+                <input  placeholder='# # # # # #'="text" id="trackingid" name="TrackId" required>
+                
+                <label for="Ccode">Enter the Courier Code</label>
+                <input type="text" id="CourierCode" name="Ccode" placeholder="usps">
+                
+                <button type="submit" id="submitBut">Track Package</button>
+            </form>
+        </section>
+        <section>
+            <div id="container"><h1>Your Tracking Details will be displayed here</h1></div>
+        </section>
+    </section>
+    
+    <section id="about">
+        <div class="about-container">
+            <h2>About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>We are dedicated to providing seamless package tracking solutions for businesses and individuals alike. Our platform supports multiple courier services, ensuring you can track your shipments regardless of the carrier.</p>
+                    <p>With real-time updates and detailed tracking information, you'll always know where your packages are and when they'll arrive at their destination.</p>
+                </div>
+                <div class="features">
+                    <div class="feature">
+                        <div class="feature-icon">🚚</div>
+                        <h3>Multi-Courier Support</h3>
+                        <p>Track packages from USPS, FedEx, UPS, and more</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Real-Time Updates</h3>
+                        <p>Get instant notifications on package status changes</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon">📱</div>
+                        <h3>Mobile Friendly</h3>
+                        <p>Track your packages on any device, anywhere</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <script src="script.js"></script>
+    
+</body>
+</html>
